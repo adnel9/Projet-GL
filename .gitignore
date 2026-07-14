@@ -1,0 +1,31 @@
+# ── Build output ─────────────────────────────────────────────
+/target/
+
+# ── Generated assembly (compiler output) ─────────────────────
+*.ass
+
+# ── Project documentation (specs, internal PDFs) ─────────────
+docs/
+planning/
+global/
+
+# ── IDE – Eclipse ─────────────────────────────────────────────
+.classpath
+.project
+.metadata
+.settings/
+
+# ── IDE – IntelliJ IDEA ───────────────────────────────────────
+.idea/
+*.iml
+
+# ── IDE – VS Code ─────────────────────────────────────────────
+.vscode/
+
+# ── OS artefacts ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+

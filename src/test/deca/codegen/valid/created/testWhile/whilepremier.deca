@@ -1,0 +1,19 @@
+{
+    int i = 2;
+    intx;
+    int num = 2147483647;
+        if (num < 2) {
+        x=0;
+        println(x);
+        }
+        while (i <= sqrt(num)) {
+            if (num % i == 0) {
+                    x=0;
+                    println(x);
+            }
+            i = i + 1;
+        }
+        x=1;
+        println(x);
+    }
+}

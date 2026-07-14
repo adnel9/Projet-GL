@@ -1,0 +1,12 @@
+class Point2D {
+    float x; 
+    void diag(float a) {
+    x = a *(a *(a * (a*2)));
+
+    }
+}
+{
+   Point2D p1 = new Point2D();
+    p1.diag(2.0);
+    println(p1.x);
+}

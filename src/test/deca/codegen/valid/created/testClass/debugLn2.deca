@@ -1,0 +1,14 @@
+class Polyexp {
+    float pexp (float m) {
+	return m * m;
+    }
+}
+{
+    Polyexp p = new Polyexp();
+    float g =2.0;
+    float d=2.0;
+    float m, fm;
+    if ( (fm = p.pexp(m = (g+d)/2.0)) > 0.0){
+        println("ok");
+    }
+}
